@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ianmilkowski-eng.github.io/portfolio/sitemap.xml
